@@ -7,4 +7,6 @@ export const DEPARTMENTS_OPTIONS = DEPARTMENTS.map((dept: string) => {
         value: dept.toLowerCase(),
         label: dept,
     };
-})
+});
+
+export const BACKEND_BASE_URL = import.meta.env.VITE_BACKEND_BASE_URL;
