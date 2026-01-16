@@ -1,4 +1,3 @@
-export * from "./subjects";
 export const DEPARTMENTS: string[] = ["CS", "Math", "English"];
 
 export const DEPARTMENTS_OPTIONS = DEPARTMENTS.map((dept: string) => {
