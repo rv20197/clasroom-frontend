@@ -10,10 +10,12 @@ import {useNotificationProvider} from './components/refine-ui/notification/use-n
 import {ThemeProvider} from './components/refine-ui/theme/theme-provider';
 import {dataProvider} from './providers/data';
 import Dashboard from './pages/Dashboard';
-import {BookOpen, Home} from 'lucide-react';
+import {BookOpen, GraduationCap, Home} from 'lucide-react';
 import {Layout} from './components/refine-ui/layout/layout';
 import SubjectList from "@/pages/subjects/SubjectList.tsx";
 import SubjectsCreate from "@/pages/subjects/Create.tsx";
+import ClassesList from "@/pages/classes/Lists.tsx";
+import ClassesCreate from "@/pages/classes/Create.tsx";
 
 function App() {
     return (
@@ -47,6 +49,15 @@ function App() {
                                         label: "Subjects",
                                         icon: <BookOpen/>
                                     }
+                                },
+                                {
+                                    name: "classes",
+                                    list: "/classes",
+                                    create: "/classes/create",
+                                    meta: {
+                                        label: "Classes",
+                                        icon: <GraduationCap/>
+                                    }
                                 }
                             ]}
                         >
@@ -62,6 +73,10 @@ function App() {
                                     <Route path={"subjects"}>
                                         <Route index element={<SubjectList/>}/>
                                         <Route path={"create"} element={<SubjectsCreate/>}/>
+                                    </Route>
+                                    <Route path={"classes"}>
+                                        <Route index element={<ClassesList />}/>
+                                        <Route path={"create"} element={<ClassesCreate/>}/>
                                     </Route>
                                 </Route>
                             </Routes>
